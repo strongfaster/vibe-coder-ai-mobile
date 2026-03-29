@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Qwen Chat",
+    "slug": "qwen-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "qwenchat",
+    "platforms": ["ios", "android"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.vibecoder.qwenchat"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.vibecoder.qwenchat",
+      "minSdkVersion": 29
+    },
+    "plugins": [
+      "expo-dev-client"
+    ]
+  }
+}
